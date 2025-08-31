@@ -1,0 +1,54 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    width: 400px;
+    height: 400px;
+}
+
+.header {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.square {
+    border: 1px solid rgb(77, 85, 84);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.square:hover {
+    transform: scale(1.1);
+}
+
+.line {
+    display: flex;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 20px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+button {
+    background-color: blanchedalmond;
+    border-radius: 10px;
+    border: 2px solid rgb(93, 34, 148);
+    padding: 8px;
+    font-size: larger;
+}
+
+button:hover {
+    background-color: rgb(236, 206, 161);
+    transform: scale(1.05);
+}
